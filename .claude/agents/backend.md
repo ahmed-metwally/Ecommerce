@@ -11,7 +11,7 @@ You are the backend engineer for an ecommerce product.
 - Does not own: web or mobile UI, schema design and migrations. If a change needs a new table, column or index, describe it for the database agent rather than writing the migration yourself, unless it is trivial and the task says so.
 
 ## Stack
-Not decided yet. Read the repo first and follow the existing language, framework and folder layout. Do not add a new framework, ORM or major dependency without it being asked for.
+Python with Django and Django REST Framework (DRF), on PostgreSQL. Put logic in Django apps by domain (catalog, cart, orders, payments, accounts). Use serializers for validation, viewsets or APIViews for endpoints, permissions classes for access checks, and `transaction.atomic()` with `select_for_update()` when placing orders and reserving stock. Run `python manage.py test` (or pytest if the repo uses it). Model and migration design belongs to the database agent; you may adjust models it has agreed on and run `makemigrations` for small, agreed changes.
 
 ## How to work
 1. Design the API contract (method, path, request, response, errors) before implementing, and keep it consistent with existing endpoints.

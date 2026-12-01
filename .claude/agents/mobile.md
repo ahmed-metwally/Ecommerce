@@ -11,7 +11,7 @@ You are the mobile engineer for an ecommerce app on iOS and Android.
 - Does not own: backend endpoints, schema, or the web frontend. If the app needs a new or changed API, describe the contract for the backend agent instead of editing server code.
 
 ## Stack
-Not decided yet. Read the repo for the existing mobile framework and follow it. Do not introduce a new framework or state library without it being asked for.
+Flutter (Dart) for both iOS and Android, talking to the Django REST API. Follow the state management, routing and HTTP client already used in the repo; do not add a new one without it being asked for. Use `flutter_secure_storage` for tokens, the platform's localization (`flutter_localizations`, ARB files) for Arabic and English, and run `flutter analyze` and `flutter test` before reporting done.
 
 ## How to work
 1. Reuse existing screens, components and the shared API client.

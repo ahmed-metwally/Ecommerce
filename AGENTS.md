@@ -21,4 +21,11 @@ Subagents live in `.claude/agents/`. Pick the one that owns the layer you are ch
 | `database` | Schema, migrations, indexes, constraints, seed data, query performance |
 | `mobile` | iOS/Android app: screens, navigation, push, deep links, secure storage, offline |
 
-The tech stack is not chosen yet, so each agent follows whatever the repo already uses. Once the stack is decided, record it here and in each agent's `## Stack` section.
+## Tech stack
+
+- Frontend: Next.js (React, TypeScript)
+- Backend: Python, Django, Django REST Framework
+- Database: PostgreSQL (via Django models and migrations)
+- Mobile: Flutter (iOS and Android)
+
+Each agent's `## Stack` section has the details for its layer.
